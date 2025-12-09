@@ -2,7 +2,6 @@
 # Recipe Bot – Local AI Chatbot (Ollama + FastAPI + Streamlit)
 
 Recipe Bot is a local AI chatbot that suggests recipes from ingredients you type. It uses Ollama (phi3:mini) as the model, a FastAPI backend, and a Streamlit chat UI. 
-
 ---
 
 ## Features
