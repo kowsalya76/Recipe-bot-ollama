@@ -1,0 +1,74 @@
+[
+  {
+    "ingredients": ["egg", "onion"],
+    "title": "Simple Egg & Onion Stir-Fry",
+    "steps": [
+      "Beat the eggs with a pinch of salt.",
+      "Slice onions thinly and sauté in oil until soft.",
+      "Add eggs and scramble together until cooked."
+    ]
+  },
+  {
+    "ingredients": ["egg", "tomato"],
+    "title": "Tomato Egg Bhurji",
+    "steps": [
+      "Chop onions and tomatoes finely.",
+      "Sauté onions, then add tomatoes and cook until soft.",
+      "Add beaten eggs, stir until just set, and season."
+    ]
+  },
+  {
+    "ingredients": ["rice", "chicken"],
+    "title": "One-Pan Chicken Rice",
+    "steps": [
+      "Rinse rice and set aside.",
+      "Sear diced, seasoned chicken in oil until lightly browned.",
+      "Add rice and water or stock, cover and simmer until rice is cooked and chicken is tender."
+    ]
+  },
+  {
+    "ingredients": ["rice", "tomato"],
+    "title": "Simple Tomato Rice",
+    "steps": [
+      "Sauté chopped onions and tomatoes in oil until soft.",
+      "Stir in rinsed rice and toast for a minute.",
+      "Add water, salt and cook until rice is fluffy and tomato is well mixed."
+    ]
+  },
+  {
+    "ingredients": ["chicken", "tomato"],
+    "title": "Quick Chicken Tomato Curry",
+    "steps": [
+      "Sauté onions, ginger and garlic until golden.",
+      "Add chopped tomatoes and cook to a thick sauce.",
+      "Add chicken pieces, spices, water and simmer until chicken is cooked through."
+    ]
+  },
+  {
+    "ingredients": ["egg", "rice"],
+    "title": "Basic Egg Fried Rice",
+    "steps": [
+      "Cook and cool rice.",
+      "Scramble eggs in a hot pan with a little oil, then push to one side.",
+      "Add rice, soy sauce and mix everything together until heated through."
+    ]
+  },
+  {
+    "ingredients": ["onion", "potato"],
+    "title": "Crispy Onion Potato Fry",
+    "steps": [
+      "Slice onions and potatoes thinly.",
+      "Pan-fry potatoes in oil until almost tender.",
+      "Add onions, salt and spices, and fry until both are golden and crisp at the edges."
+    ]
+  },
+  {
+    "ingredients": ["egg", "spinach"],
+    "title": "Garlic Spinach Scrambled Eggs",
+    "steps": [
+      "Sauté chopped garlic and spinach in a little oil until wilted.",
+      "Beat eggs with salt and pepper.",
+      "Pour eggs over spinach and gently scramble until just set."
+    ]
+  }
+]
