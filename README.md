@@ -18,18 +18,18 @@ Recipe Bot is a local AI chatbot that suggests recipes from ingredients you type
 ```
 recipe-bot/
 ├── backend/
-│ ├── app.py # FastAPI API
-│ ├── check_ollama.py # Ollama health check
-│ ├── fine_tune_prompt.py # Builds prompt from recipes.json
+│ ├── app.py                # FastAPI API
+│ ├── check_ollama.py       # Ollama health check
+│ ├── fine_tune_prompt.py   # Builds prompt from recipes.json
 │ ├── data/
-│ │ └── recipes.json # Custom recipe examples (ingredients → steps)
-│ ├── requirements.txt # Backend dependencies
-│ └── .venv/ # Python virtual environment
+│ │ └── recipes.json        # Custom recipe examples (ingredients → steps)
+│ ├── requirements.txt      # Backend dependencies
+│ └── .venv/                # Python virtual environment
 ├── frontend/
-│ ├── app.py # Streamlit chat UI
-│ ├── requirements.txt # Frontend dependencies
-│ └── test_call_backend.py # Simple script to test /generate-recipe
-├── .env # OLLAMA_MODEL=phi3:mini
+│ ├── app.py                # Streamlit chat UI
+│ ├── requirements.txt      # Frontend dependencies
+│ └── test_call_backend.py  # Simple script to test /generate-recipe
+├── .env                    # OLLAMA_MODEL=phi3:mini
 └── README.md
 ```
 
